@@ -1,0 +1,256 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Define custom theme colors for purple and inter font */
+:root {
+  --color-primary: #6c5ce7; /* Modern Violet */
+  --color-primary-dark: #5a4ad3; /* Darker Violet for hover */
+  --color-bg-subtle: #f4f5f7; /* Light Gray Background */
+  --color-text-dark: #1f2937; /* Dark text for headers */
+  --color-text-medium: #6b7280; /* Medium gray text */
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: var(--color-bg-subtle);
+  /* Center content in the viewport */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+/* Utility Classes for colors */
+.primary-bg {
+  background-color: var(--color-primary);
+}
+.primary-text {
+  color: var(--color-primary);
+}
+.text-medium {
+  color: var(--color-text-medium);
+}
+
+/* Login Card Container */
+.login-card {
+  width: 100%;
+  max-width: 448px;
+  background-color: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  /* Removed transition: all 0.3s; */
+}
+
+/* Header Styles */
+.card-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.card-title {
+  color: var(--color-primary);
+  font-size: 2.25rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.card-subtitle {
+  color: var(--color-text-medium);
+  font-size: 1rem;
+}
+
+/* Form Grouping and Spacing */
+.login-form > div {
+  margin-bottom: 24px;
+}
+
+/* Label Styles */
+.form-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 4px;
+}
+
+/* Custom Styles for Input Fields */
+.auth-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  /* Removed transition: all 0.2s; */
+  background-color: white;
+  box-sizing: border-box;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  /* Purple ring effect */
+  box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.2);
+}
+
+/* Forgot Password Link positioning */
+.forgot-password {
+  margin-top: 8px;
+  text-align: right;
+}
+
+.primary-link {
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--color-primary);
+  /* Removed transition: color 0.15s; */
+}
+
+.primary-link:hover {
+  color: var(--color-text-dark);
+}
+
+/* Custom Styles for CTA Button */
+.auth-btn {
+  width: 100%;
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  color: white;
+  border: none;
+  /* Removed transition: all 0.2s; */
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(108, 92, 231, 0.4);
+  margin-top: 32px;
+  font-size: small;
+}
+
+.auth-btn:hover {
+  background-color: var(--color-primary-dark);
+  box-shadow: 0 0 15px rgba(108, 92, 231, 0.6);
+}
+
+/* Separator */
+.separator-or {
+  margin-top: 32px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.separator-or::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #d1d5db;
+  z-index: 0;
+}
+
+.separator-text {
+  position: relative;
+  z-index: 1;
+  padding: 0 8px;
+  background-color: white;
+  color: var(--color-text-medium);
+  font-size: 0.875rem;
+}
+
+/* ---------------------------------- */
+/* Social Buttons Styling (New/Modified) */
+/* ---------------------------------- */
+.social-buttons {
+  display: flex;
+  gap: 16px; /* Spacing between buttons */
+  margin-top: 24px;
+  flex-wrap: wrap; /* Allows wrapping on smaller screens */
+}
+
+.social-btn {
+  /* Styles shared with original */
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  color: #374151;
+  font-weight: 500;
+  background-color: white;
+  /* Removed transition: all 0.15s; */
+  cursor: pointer;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-size: small;
+
+  /* New Flexbox properties */
+  flex-grow: 1;
+  flex-basis: 0; /* Important for flex-grow to work properly */
+  margin-top: 0; /* Removed old margin top */
+}
+
+.social-btn:hover {
+  background-color: #f9fafb;
+}
+
+.social-icon {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+}
+
+/* Responsive: force buttons to stack on very small screens */
+@media (max-width: 480px) {
+  .social-buttons {
+    flex-direction: column;
+  }
+  .social-btn {
+    width: 100%;
+    flex-basis: auto;
+  }
+}
+/* ---------------------------------- */
+
+/* Registration Prompt */
+.register-prompt {
+  margin-top: 32px;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--color-text-medium);
+}
+
+.register-prompt p {
+  color: var(--color-text-medium);
+}
+
+/* Responsive adjustments for the card */
+@media (max-width: 640px) {
+  body {
+    padding: 0;
+  }
+  .login-card {
+    margin: 0;
+    border-radius: 0;
+    min-height: 100vh;
+    box-shadow: none;
+    padding: 48px 24px;
+  }
+}
+
+@media (min-width: 641px) {
+  body {
+    padding: 32px;
+  }
+}
+/* End of style.css */
